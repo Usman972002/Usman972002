@@ -104,21 +104,21 @@ A 3-tier MERN application deployed end-to-end on AWS EKS through a full DevSecOp
 
 **Tech:** Docker · Jenkins · SonarQube · OWASP Dependency-Check · Trivy · ArgoCD · AWS EKS · Helm · Prometheus · Grafana
 
-🔗 GitHub: `[https://github.com/Usman972002/end-to-end-devops-project]`
+🔗 GitHub: https://github.com/Usman972002/end-to-end-devops-project
 
 ### 🔹 MERN Real-Time Chat App — DevOps Transformation
 Retrofitted DevOps practices onto an existing production-style MERN chat application. Containerized the React frontend (multi-stage Docker build served via NGINX) and Node.js/Express backend, then deployed both to a self-managed Kubernetes cluster on AWS EC2. Built a Jenkins CI/CD pipeline with SonarQube analysis and Trivy scanning that blocks builds on HIGH/CRITICAL findings, and added Prometheus/Grafana monitoring via Helm.
 
 **Tech:** Docker · Kubernetes · Jenkins · SonarQube · Trivy · Prometheus · Grafana · Node.js · React · Socket.IO
 
-🔗 GitHub: `[https://github.com/Usman972002/mai-realtime-chat-app]`
+🔗 GitHub: https://github.com/Usman972002/mai-realtime-chat-app
 
 ### 🔹 Terraform AWS Infrastructure Automation
 Provisioned a complete AWS network from scratch using Terraform — VPC with public/private subnets across two availability zones, Internet Gateway, NAT Gateway, route tables, and security groups — structured as reusable modules. Configured remote state in S3 with DynamoDB locking, and used Terraform workspaces to deploy isolated dev/staging/prod environments from the same module code.
 
 **Tech:** Terraform · AWS (VPC, Subnets, IGW, NAT, EC2) · Infrastructure as Code
 
-🔗 GitHub: `[https://github.com/Usman972002/terraform-aws-infra-automation]`
+🔗 GitHub: https://github.com/Usman972002/terraform-aws-infra-automation
 
 ---
 
@@ -160,10 +160,10 @@ Started as a full-stack MERN engineer, moved into owning Docker/EC2 deployments 
 ## Connect With Me
 
 <p>
-  <a href="[ADD_LINKEDIN_URL]"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/usmanshaik-devops/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/Usman972002"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:[ADD_EMAIL]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="[ADD_PORTFOLIO_URL]"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="mailto:mohammedusmanshaik197822@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://cloudwithusman.online/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 </p>
 
 ---
